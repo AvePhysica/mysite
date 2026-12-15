@@ -84,5 +84,6 @@ export const japaneseVocabularyProgress = {
     "2026-12-07": 27,
     "2026-12-09": 21,
     "2026-12-13": 11,
+    "2026-12-15": 23,
   },
 };
